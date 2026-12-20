@@ -1,6 +1,6 @@
 # SHA-256
 
-This project is an assesment for Computational Theory 2026 with Ian McLoughlin, ATU Galway. It implements the SHA-256 has function from the
+This project is an assessment for Computational Theory 2026 with Ian McLoughlin, ATU Galway created by Maciej Stech (G00428784). It implements the SHA-256 hash function from the
 Secure Hash Standard (FIPS 180-4) using Python and NumPy.
 
 All work is completed in problems.ipyb and is broken down through 6 problems:
@@ -14,11 +14,19 @@ All work is completed in problems.ipyb and is broken down through 6 problems:
 
 ## Running the project
 
-Requires Python 3.10+
+Requires Python 3.12+ (Version tested)
 
 ```bash
-git clone https://github.com/ianmcloughlin/computational-theory.git
+git clone https://github.com/MaciejStech/Computational-Theory.git
 cd Computational-Theory
+pip install -r requirements.txt
+jupyter notebook problems.ipynb
+```
+
+If you hit a WinError 2 problem use the following steps
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 jupyter notebook problems.ipynb
 ```
